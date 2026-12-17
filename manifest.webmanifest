@@ -1,0 +1,6 @@
+{
+  "name":"Gym Krillion","short_name":"Gym Krillion",
+  "description":"Six gym trivia questions with pixel clues and rare answers.",
+  "display":"standalone","start_url":"/","scope":"/","theme_color":"#0b1021","background_color":"#090e1c",
+  "icons":[{"src":"/gymkrillion-icon-192.png","sizes":"192x192","type":"image/png"},{"src":"/gymkrillion-icon-512.png","sizes":"512x512","type":"image/png"}]
+}
