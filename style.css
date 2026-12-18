@@ -316,3 +316,35 @@ footer p,footer a{font-size:15px;color:#b8c5dd;line-height:1.6}
 @media(prefers-contrast:more),(prefers-reduced-transparency:reduce){
  .console,.jump,.tools button{background:#101529}
 }
+.language-picker{height:44px;min-width:64px;position:relative;display:flex;align-items:center;justify-content:center;gap:6px;border-radius:12px;background:#0b1226ef;border:1px solid #ffffff36;color:#fff;font-size:13px;font-weight:800}
+.language-picker:hover{background:#28364f}
+.language-picker:focus-within{outline:3px solid var(--accent);outline-offset:2px}
+.language-picker select{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%;font-size:16px}
+.tools .language-picker svg{height:18px;width:18px}
+.micro-actions{justify-content:space-between}
+.round-hints{color:#ffd695;line-height:1.45;font-weight:700;letter-spacing:.04em;margin:0;font-size:14px}
+.round-hints:not([hidden]){margin-top:6px}
+.round-copy .explain,.round-copy h2,.source-item,.round-log{overflow-wrap:anywhere}
+.flight:lang(zh) .kicker,.flight:lang(zh) .eyebrow{letter-spacing:.04em}
+.flight:lang(zh) h2{line-height:1.32}
+.flight:lang(es) .button{padding-inline:10px}
+.flight[aria-busy=true] .console{cursor:progress}
+.flight[aria-busy=true] #submit-answer,.flight[aria-busy=true] .primary{filter:saturate(.65)}
+@media(max-width:520px){
+  .flight:not([data-phase=lobby]) .tools{gap:3px}
+  .flight:not([data-phase=lobby]) .tools #share{display:none}
+  .flight:not([data-phase=lobby]) .hud{gap:5px}
+  .flight:not([data-phase=lobby]) .hud-label{display:none}
+  .tools .language-picker{min-width:57px}
+  .answer-form input{font-size:16px}
+  .round-layout:has(.answer-form:focus-within) .round-art{order:2}
+}
+@media(max-width:365px){
+  .flight:not([data-phase=lobby]) .hud .pips{display:none}
+  .flight:not([data-phase=lobby]) .hud-number:last-child::before{content:'/ ';color:#adbad4}
+  .flight:lang(es) .modes{gap:5px}
+  .flight:lang(es) .modes .button{font-size:14px;padding-inline:6px}
+}
+@media(max-height:480px) and (orientation:landscape){
+  .flight:lang(es) .modes .button{font-size:14px;padding-inline:6px}
+}

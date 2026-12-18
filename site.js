@@ -1,6 +1,7 @@
 const byId = id => document.getElementById(id)
 function toggleIcon(control,id,text) {
   control.querySelector("use").setAttribute("href","#i-"+id)
+  text=window.gameText?.(text)||text
   control.title=text
   control.setAttribute("aria-label",text)
 }
@@ -33,7 +34,7 @@ if(flight){
   let timer
   byId("share").onclick=async()=>{
     const url=location.origin+location.pathname
-    let note="Game link copied"
+    let note=window.gameText?.('Game link copied')||'Game link copied'
     try{
       if(navigator.share) {await navigator.share({title:document.title,url});return}
       await navigator.clipboard.writeText(url)

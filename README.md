@@ -16,7 +16,9 @@ After each guess, open the reveal to compare answers and see why each one fits. 
 
 ## Take a turn in the weight room
 
-[Liftillion](https://gymkrillion.online/liftillion/) focuses on lifts, grips, and strength equipment. Each game has 42 illustrated questions and keeps its own progress, so you can try both daily challenges.
+[Liftillion](https://gymkrillion.online/liftillion/) focuses on lifts, grips, and strength equipment. Each game has 180 illustrated questions and keeps its own progress. Play 30 daily sets without repeating a question. Practice has its own rotation.
+
+Use the globe to choose English, Spanish, Simplified Chinese or Traditional Chinese. You can answer in any supported language. Choose **First letters** for a hint without losing points.
 
 ![The moonlit weight room and its panda lifter](art/gymkrillion-panda.webp)
 
