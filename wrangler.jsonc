@@ -4,7 +4,7 @@
   "compatibility_date":"2026-06-01",
   "compatibility_flags":["nodejs_compat"],
   "secrets":{"required":["GYM_BANK_KEY"]},
-  "assets":{"binding":"ASSETS","directory":".","html_handling":"force-trailing-slash","not_found_handling":"404-page","run_worker_first":["/api/*"]},
+  "assets":{"binding":"ASSETS","directory":".","html_handling":"force-trailing-slash","not_found_handling":"404-page","run_worker_first":["/api/*","/play/","/play-lift/"]},
   "durable_objects":{"bindings":[{"name":"GAMES","class_name":"GymStore"}]},
   "migrations":[{"tag":"v1","new_sqlite_classes":["GymStore"]}]
 }
