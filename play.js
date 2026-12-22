@@ -121,6 +121,7 @@ const localeNames={en:'English',es:'Español',zh:'简体中文','zh-Hant':'繁�
 let preferred=''
 try{preferred=localStorage.getItem('gymkrillion.language')||''}catch{}
 if(!Object.hasOwn(localeNames,preferred))preferred=''
+if (window.parent !== window && /^\/play(?:-lift)?\/$/.test(location.pathname)) preferred='en'
 let locale=preferred||automatic
 languageBox.value=preferred
 languageBox.options[0].textContent='Auto · '+localeNames[automatic]
