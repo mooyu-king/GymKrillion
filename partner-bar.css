@@ -13,3 +13,7 @@
 #partner-info button{box-sizing:border-box;padding:0;min-width:44px}
 body:has(#partner-info) main #flight{min-height:calc(100dvh - 44px)!important;max-height:none;aspect-ratio:auto}
 @media(max-width:800px){body:has(#partner-info) #flight .console{margin-top:62px;margin-bottom:12px;align-self:center}}
+@media(max-height:480px){
+ body:has(#partner-info) #flight:not([data-phase=lobby]) .console{align-self:start;margin-block:62px 14px;max-height:none}
+ body:has(#partner-info) #flight:not([data-phase=lobby]){grid-template-rows:auto;height:auto;overflow:visible}
+}
