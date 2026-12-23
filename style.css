@@ -360,3 +360,11 @@ footer p,footer a{font-size:15px;color:#b8c5dd;line-height:1.6}
 .ticker a{color:white}.ticker .scroll:focus-within{animation-play-state:paused!important}
 @media(max-width:1080px){.gym-more summary span{display:none}.head nav a:nth-child(n+3){display:none}}
 @media(max-width:660px){.head nav{display:none}.gym-more{margin-left:auto}.head{gap:7px}}
+
+.gym-pick{display:flex;align-items:center;gap:clamp(14px,3vw,30px);margin:24px auto 48px;width:min(92%,870px);padding:14px;border:1px solid #928ac254;border-radius:22px;text-decoration:none;color:#faf7ff;background:linear-gradient(115deg,#332958,#17142e);text-align:left}
+.gym-pick img{width:32%;height:auto;aspect-ratio:16/9;border-radius:12px}
+.gym-pick strong,.gym-pick small{display:block}.gym-pick small{color:#9ae8cf;font:700 12px/1.6 system-ui;text-transform:uppercase;letter-spacing:1px}
+.gym-pick strong{font-size:clamp(19px,3vw,26px);line-height:1.4}.gym-pick:focus-visible{outline:3px solid #f8c757}
+.gym-pick span{line-height:1.45;font-size:15px}.gym-pick svg{margin-left:auto;flex:none}
+@media(max-width:580px){.gym-pick{flex-wrap:wrap}.gym-pick img{width:100%}.gym-pick span{max-width:83%}}
+.winter[data-quiz]{--tone:#9ae8cf}
